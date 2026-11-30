@@ -1,34 +1,16 @@
 WEBVTT
 
-1
-00:00:03.100 --> 00:00:05.119
-Capítulo trece.
+00:00:00.000 --> 00:00:12.190
+Elegir un reporte. Abra Reportes y seleccione la pregunta que quiere responder. La consulta de reportes y el acceso a la bitácora tienen permisos distintos.
 
-2
-00:00:05.069 --> 00:00:07.647
-Auditoría y reportes.
+00:00:12.440 --> 00:00:23.990
+Consultar formularios finalizados. Indique el rango de fechas y consulte los formularios finalizados. Lea el rango aplicado junto con el resultado.
 
-3
-00:00:08.230 --> 00:00:13.375
-El administrador abre Reportes y encuentra los informes disponibles.
+00:00:24.240 --> 00:00:34.016
+Revisar el diligenciamiento. Este reporte permite revisar el estado de los formularios y decidir si necesita el desglose por secciones.
 
-4
-00:00:13.936 --> 00:00:19.589
-Formularios finalizados muestra quién terminó cada formulario en un rango de fechas.
+00:00:34.266 --> 00:00:47.416
+Consultar la bitácora. La cuenta autorizada puede consultar el registro de actividad. Use los filtros para localizar el evento; los registros no se editan desde esta pantalla.
 
-5
-00:00:20.146 --> 00:00:24.314
-Última conexión muestra el último ingreso de cada usuario.
-
-6
-00:00:24.868 --> 00:00:32.370
-La bitácora registra quién hizo qué, cuándo, desde qué dirección, y el valor anterior y el nuevo.
-
-7
-00:00:32.926 --> 00:00:37.941
-Solo se agregan registros: nadie puede editarlos ni borrarlos.
-
-8
-00:00:38.512 --> 00:00:49.073
-El auditor, en este caso la Gerencia de ciencia, tecnología e innovación, también consulta reportes y bitácora, sin poder modificar nada.
-
+00:00:47.666 --> 00:01:00.736
+Consultar la última conexión. Para revisar cuándo ingresó una cuenta, abra Última conexión. Este reporte responde una pregunta distinta de la bitácora de cambios.

@@ -1,42 +1,13 @@
 WEBVTT
 
-1
-00:00:03.100 --> 00:00:05.171
-Capítulo dos.
+00:00:00.000 --> 00:00:11.070
+Localizar una cuenta. Abra Usuarios. Busque la cuenta que necesita antes de editarla y compruebe su entidad para no modificar la de otra persona.
 
-2
-00:00:05.121 --> 00:00:09.276
-Usuarios y roles, la tarea del administrador.
+00:00:11.320 --> 00:00:21.120
+Crear un usuario. Para una cuenta nueva, diligencie los datos solicitados. Revise el rol y la entidad antes de guardar.
 
-3
-00:00:09.886 --> 00:00:14.132
-El administrador entra a Hēma y abre la opción Usuarios.
+00:00:21.370 --> 00:00:33.560
+Revisar el menú de un rol. En Roles y menús consulte qué categorías corresponden a cada perfil. Ver un módulo en esta consulta no concede acceso a él.
 
-4
-00:00:14.704 --> 00:00:21.359
-La lista muestra usuario, documento, correo, entidad y estado de cada persona.
-
-5
-00:00:21.922 --> 00:00:27.848
-Con el buscador encuentra a alguien por nombre, documento, correo o entidad.
-
-6
-00:00:28.420 --> 00:00:35.909
-Con Nuevo usuario se crea una cuenta: se indica el rol y, si aplica, la entidad a la que pertenece.
-
-7
-00:00:36.478 --> 00:00:43.875
-Editar permite cambiar los datos o el rol de una persona que ya existe, o desactivarla sin borrar su historia.
-
-8
-00:00:44.440 --> 00:00:50.796
-En Roles y menús se ve qué categorías del menú tiene cada uno de los dieciséis roles de Campus.
-
-9
-00:00:51.346 --> 00:01:01.999
-Así, por ejemplo, el comité evaluador solo ve evaluación, y el beneficiario ve su postulación, diagnóstico, hojas de ruta y firmas.
-
-10
-00:01:02.572 --> 00:01:10.256
-Además, a cada gestor GMA se le asignan las entidades que acompaña, y solo ve la información de esas entidades.
-
+00:00:33.810 --> 00:00:47.680
+Reconocer el límite del rol. Administrar usuarios no permite asignar entidades a gestores. Esa tarea corresponde al Administrador Campus y sólo aparece con el permiso correspondiente.

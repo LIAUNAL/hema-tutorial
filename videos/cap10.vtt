@@ -3,11 +3,11 @@ WEBVTT
 00:00:00.000 --> 00:00:13.070
 Cargar el catálogo. El integrador descarga la plantilla, incorpora sus servicios y carga el archivo. Cada carga produce una versión que se puede seguir por separado.
 
-00:00:13.320 --> 00:00:25.270
+00:00:13.320 --> 00:00:25.350
 Seguir una versión. Abra Versiones del catálogo y localice la carga de CEIBA. Revise su estado antes de solicitar validación o iniciar otra carga.
 
-00:00:25.520 --> 00:00:37.470
+00:00:25.600 --> 00:00:37.550
 Distinguir el catálogo vigente. El catálogo vigente contiene la versión aprobada que puede usarse en las hojas de ruta. Una carga pendiente no la sustituye.
 
-00:00:37.720 --> 00:00:51.430
+00:00:37.800 --> 00:00:51.510
 Consultar desde dirección. Desde dirección se pueden consultar las versiones recibidas. Revise su estado: cargar una plantilla no equivale a aprobarla ni a publicar sus precios.

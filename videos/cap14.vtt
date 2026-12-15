@@ -1,28 +1,140 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.870
-Proponer el plan. El plan del servicio mil dos ya está enviado. Revise las actividades y el historial. El integrador sólo podrá editarlo de nuevo si el gestor lo devuelve.
+paso-1-1
+00:00:00.000 --> 00:00:02.169 line:76%
+Proponer el plan.
 
-00:00:14.120 --> 00:00:25.270
-Revisar el plan. El gestor asignado revisa el plan propuesto. Puede aprobarlo o devolverlo al integrador con indicaciones para corregirlo.
+paso-1-2
+00:00:02.169 --> 00:00:05.409 line:76%
+El plan del servicio mil dos ya está enviado.
 
-00:00:25.520 --> 00:00:39.710
-Reportar y corregir un hito. En Hitos y evidencias, escriba el número del servicio de la hoja de ruta y elija Ver hitos. Desde allí puede revisar sus entregas antes de registrar un avance.
+paso-1-3
+00:00:05.409 --> 00:00:08.615 line:76%
+Revise las actividades y el historial.
 
-00:00:39.960 --> 00:00:51.830
-Decidir sobre la evidencia. Abra Hitos por validar. Revise la descripción y el archivo antes de validar la entrega o devolverla con un motivo concreto.
+paso-1-4
+00:00:08.615 --> 00:00:13.480 line:76%
+El integrador sólo podrá editarlo
+de nuevo si el gestor lo devuelve.
 
-00:00:52.080 --> 00:01:00.872
-Comprobar el progreso. Vuelva al avance de la entidad para consultar el estado de sus servicios y distinguir el seguimiento del cierre.
+paso-2-1
+00:00:13.720 --> 00:00:15.876 line:76%
+Revisar el plan.
 
-00:01:01.122 --> 00:01:13.712
-Registrar la conformidad. Desde Conformidad, la entidad revisa la entrega de su servicio. Esta intervención es distinta de la validación de un hito por el gestor.
+paso-2-2
+00:00:15.876 --> 00:00:19.200 line:76%
+El gestor asignado revisa el plan propuesto.
 
-00:01:13.962 --> 00:01:27.672
-Revisar el cierre. El servicio mil tres todavía espera la conformidad del beneficiario. El aviso explica por qué no puede cerrarse. Validar un hito no reemplaza esa conformidad.
+paso-2-3
+00:00:19.200 --> 00:00:24.600 line:76%
+Puede aprobarlo o devolverlo al integrador
+con indicaciones para corregirlo.
 
-00:01:27.922 --> 00:01:39.952
-Leer el motivo de devolución. Si el gestor devuelve de nuevo el hito, lea el motivo más reciente junto a Corregir. La indicación corresponde a esa entrega.
+paso-3-1
+00:00:24.840 --> 00:00:27.664 line:76%
+Leer el motivo de devolución.
 
-00:01:40.202 --> 00:01:56.232
-Reenviar con evidencia nueva. La opción Corregir aparece para entregas devueltas. Cuando esté disponible, úsela para ir a Descripción del avance. Ajuste el texto y adjunte la nueva evidencia antes de reenviar.
+paso-3-2
+00:00:27.664 --> 00:00:31.742 line:76%
+En Hitos y evidencias,
+abra el servicio mil tres.
+
+paso-3-3
+00:00:31.742 --> 00:00:35.723 line:76%
+El gestor devolvió el informe
+de vigilancia tecnológica.
+
+paso-3-4
+00:00:35.723 --> 00:00:40.240 line:76%
+Junto a Corregir, lea qué
+fuentes y fechas debe incluir.
+
+paso-4-1
+00:00:40.480 --> 00:00:42.854 line:76%
+Corregir la evidencia.
+
+paso-4-2
+00:00:42.854 --> 00:00:44.675 line:76%
+Pulse Corregir.
+
+paso-4-3
+00:00:44.675 --> 00:00:50.553 line:76%
+Revise la descripción del avance y adjunte
+una nueva evidencia que responda a la observación.
+
+paso-4-4
+00:00:50.553 --> 00:00:54.360 line:76%
+Reenvíe la entrega
+para que el gestor la revise.
+
+paso-5-1
+00:00:54.600 --> 00:00:57.268 line:76%
+Decidir sobre la evidencia.
+
+paso-5-2
+00:00:57.268 --> 00:00:59.500 line:76%
+Abra Hitos por validar.
+
+paso-5-3
+00:00:59.500 --> 00:01:06.240 line:76%
+Revise la descripción y el archivo antes de validar
+la entrega o devolverla con un motivo concreto.
+
+paso-6-1
+00:01:06.480 --> 00:01:08.990 line:76%
+Registrar la conformidad.
+
+paso-6-2
+00:01:08.990 --> 00:01:13.696 line:76%
+Desde Conformidad, la entidad
+revisa la entrega de su servicio.
+
+paso-6-3
+00:01:13.696 --> 00:01:18.720 line:76%
+Esta intervención es distinta
+de la validación de un hito por el gestor.
+
+paso-7-1
+00:01:18.960 --> 00:01:21.172 line:76%
+Revisar el cierre.
+
+paso-7-2
+00:01:21.172 --> 00:01:25.652 line:76%
+El servicio mil tres todavía espera
+la conformidad del beneficiario.
+
+paso-7-3
+00:01:25.652 --> 00:01:28.786 line:76%
+El aviso explica por qué no puede cerrarse.
+
+paso-7-4
+00:01:28.786 --> 00:01:32.480 line:76%
+Validar un hito no reemplaza esa conformidad.
+
+paso-8-1
+00:01:32.720 --> 00:01:35.052 line:76%
+Comprobar el progreso.
+
+paso-8-2
+00:01:35.052 --> 00:01:41.495 line:76%
+En Avance por beneficiario, compare los servicios
+terminados con los registrados como prestados.
+
+paso-8-3
+00:01:41.495 --> 00:01:47.400 line:76%
+Cuando se cierran todos los servicios de la entidad,
+se habilita el diagnóstico de salida.
+
+paso-9-1
+00:01:47.640 --> 00:01:50.645 line:76%
+Registrar el diagnóstico de salida.
+
+paso-9-2
+00:01:50.645 --> 00:01:57.459 line:76%
+Al finalizar el plan, el gestor asignado registra
+una nueva calificación para las ocho dimensiones.
+
+paso-9-3
+00:01:57.459 --> 00:02:02.320 line:76%
+El diagnóstico de entrada se conserva
+para comparar los resultados.

@@ -1,19 +1,101 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.790
-Encontrar el expediente. Abra Estado de postulaciones y localice el radicado. El equipo habilitador revisa el expediente de la entidad que figura en esa fila.
+paso-1-1
+00:00:00.000 --> 00:00:02.568 line:76%
+Encontrar el expediente.
 
-00:00:12.040 --> 00:00:23.830
-Revisar cada documento. Revise los documentos por separado. Si uno requiere subsanación, indique qué se debe corregir antes de emitir el informe.
+paso-1-2
+00:00:02.568 --> 00:00:06.312 line:76%
+Abra Estado de postulaciones
+y localice el radicado.
 
-00:00:24.080 --> 00:00:39.070
-Corregir dentro del plazo. Si recibe una devolución, lea la observación y la fecha límite en hora de Colombia. Al vencer el plazo puede consultar el motivo, pero ya no puede reemplazar el archivo.
+paso-1-3
+00:00:06.312 --> 00:00:11.560 line:76%
+El equipo habilitador revisa el expediente
+de la entidad que figura en esa fila.
 
-00:00:39.320 --> 00:00:51.750
-Consolidar y abrir cohorte. El líder revisa los resultados de habilitación. Desde Elegibles y cohortes puede consolidar la lista y abrir la cohorte correspondiente.
+paso-2-1
+00:00:11.800 --> 00:00:14.341 line:76%
+Revisar cada documento.
 
-00:00:52.000 --> 00:01:06.670
-Leer la fecha límite. La pantalla muestra el expediente de demostración. Si le solicitan subsanar un documento, busque el aviso con la fecha límite en hora de Colombia y corrija sólo el archivo observado.
+paso-2-2
+00:00:14.341 --> 00:00:18.434 line:76%
+Marque cada documento como
+Cumple o Requiere subsanación.
 
-00:01:06.920 --> 00:01:23.830
-Consultar tras el vencimiento. En esta toma, la fecha visible es la de radicación, no una fecha de vencimiento. Si vence un plazo de subsanación, podrá consultar la observación, pero ya no podrá adjuntar la corrección.
+paso-2-3
+00:00:18.434 --> 00:00:22.396 line:76%
+En el segundo caso, explique
+qué debe cambiar la entidad.
+
+paso-2-4
+00:00:22.396 --> 00:00:25.560 line:76%
+Luego emita el informe preliminar.
+
+paso-3-1
+00:00:25.800 --> 00:00:28.219 line:76%
+Leer la fecha límite.
+
+paso-3-2
+00:00:28.219 --> 00:00:32.380 line:76%
+En Mi postulación, lea el aviso
+del informe preliminar.
+
+paso-3-3
+00:00:32.380 --> 00:00:35.459 line:76%
+Compruebe la fecha y la hora de Colombia.
+
+paso-3-4
+00:00:35.459 --> 00:00:40.320 line:76%
+Si el plazo sigue abierto,
+elija Subsanar documentos.
+
+paso-4-1
+00:00:40.560 --> 00:00:43.361 line:76%
+Corregir el archivo observado.
+
+paso-4-2
+00:00:43.361 --> 00:00:46.437 line:76%
+Lea la observación junto al documento.
+
+paso-4-3
+00:00:46.437 --> 00:00:51.311 line:76%
+Reemplace solo el archivo señalado
+y envíe la corrección dentro del plazo.
+
+paso-4-4
+00:00:51.311 --> 00:00:54.720 line:76%
+Los documentos que cumplen se conservan.
+
+paso-5-1
+00:00:54.960 --> 00:00:57.658 line:76%
+Consultar el plazo vencido.
+
+paso-5-2
+00:00:57.658 --> 00:01:04.477 line:76%
+Cuando vence el plazo, la entidad puede consultar
+el expediente, pero ya no puede reemplazar el archivo.
+
+paso-5-3
+00:01:04.477 --> 00:01:09.120 line:76%
+No confunda el límite para corregir
+con la fecha de radicación.
+
+paso-6-1
+00:01:09.360 --> 00:01:12.330 line:76%
+Registrar el acto administrativo.
+
+paso-6-2
+00:01:12.330 --> 00:01:16.588 line:76%
+Tras consolidar la habilitación,
+elija la convocatoria.
+
+paso-6-3
+00:01:16.588 --> 00:01:21.860 line:76%
+Registre el número, la fecha y el archivo
+del acto firmado fuera de Hēma.
+
+paso-6-4
+00:01:21.860 --> 00:01:26.600 line:76%
+Después revise los elegibles
+vigentes para abrir la cohorte.

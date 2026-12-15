@@ -1,13 +1,109 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:12.830
-Consultar la radicación. En Mi postulación se reúnen los documentos habilitantes, la tipología y la constancia. En este ejemplo la entidad ya radicó su expediente.
+paso-1-1
+00:00:00.000 --> 00:00:02.511 line:76%
+Preparar los documentos.
 
-00:00:13.080 --> 00:00:25.270
-Identificar quién debe actuar. Consulte el estado para saber si debe actuar la entidad o el equipo revisor. Una postulación radicada conserva el número de su constancia.
+paso-1-2
+00:00:02.511 --> 00:00:08.052 line:76%
+Desde Mi postulación, revise los documentos
+obligatorios de su convocatoria.
 
-00:00:25.520 --> 00:00:39.550
-Diligenciar por secciones. Abra el formulario asignado y revise qué secciones faltan. Después del cierre, las respuestas guardadas se pueden consultar pero ya no se pueden enviar cambios.
+paso-1-3
+00:00:08.052 --> 00:00:12.840 line:76%
+Compruebe el nombre de cada archivo
+y use Reemplazar si se equivocó.
 
-00:00:39.800 --> 00:00:53.030
-Configurar los formularios. El administrador trabaja desde Formularios. Los mensajes de bienvenida y despedida se configuran por separado del diligenciamiento del beneficiario.
+paso-2-1
+00:00:13.080 --> 00:00:15.355 line:76%
+Elegir la modalidad.
+
+paso-2-2
+00:00:15.355 --> 00:00:19.162 line:76%
+Elija la tipología y abra
+la postulación primaria.
+
+paso-2-3
+00:00:19.162 --> 00:00:21.003 line:76%
+Lea la declaración.
+
+paso-2-4
+00:00:21.003 --> 00:00:25.906 line:76%
+Si la acepta, seleccione la modalidad
+que corresponde a su propuesta.
+
+paso-2-5
+00:00:25.906 --> 00:00:29.480 line:76%
+La etapa técnica conservará esa elección.
+
+paso-3-1
+00:00:29.720 --> 00:00:32.365 line:76%
+Completar la tabla del equipo.
+
+paso-3-2
+00:00:32.365 --> 00:00:36.020 line:76%
+Diligencie cada sección
+del formulario asignado.
+
+paso-3-3
+00:00:36.020 --> 00:00:40.434 line:76%
+En Equipo y soportes,
+agregue una fila por integrante.
+
+paso-3-4
+00:00:40.434 --> 00:00:45.800 line:76%
+Espere el guardado automático y adjunte
+el soporte en la fila correspondiente.
+
+paso-4-1
+00:00:46.040 --> 00:00:48.778 line:76%
+Revisar antes de finalizar.
+
+paso-4-2
+00:00:48.778 --> 00:00:52.176 line:76%
+Seleccione Guardar y finalizar formulario.
+
+paso-4-3
+00:00:52.176 --> 00:00:55.226 line:76%
+Revise la autorización antes de enviar.
+
+paso-4-4
+00:00:55.226 --> 00:01:01.480 line:76%
+Si falta un dato o un archivo, use el enlace
+del aviso para volver al campo pendiente.
+
+paso-5-1
+00:01:01.720 --> 00:01:04.230 line:76%
+Radicar la postulación.
+
+paso-5-2
+00:01:04.230 --> 00:01:10.092 line:76%
+Con el formulario finalizado, compruebe
+los datos de la persona representante legal.
+
+paso-5-3
+00:01:10.092 --> 00:01:13.239 line:76%
+Pulse Radicar postulación y confirme.
+
+paso-5-4
+00:01:13.239 --> 00:01:17.200 line:76%
+Este paso envía el expediente
+al equipo habilitador.
+
+paso-6-1
+00:01:17.440 --> 00:01:19.890 line:76%
+Conservar la constancia.
+
+paso-6-2
+00:01:19.890 --> 00:01:23.941 line:76%
+Después de radicar,
+el estado cambia a Postulante.
+
+paso-6-3
+00:01:23.941 --> 00:01:27.822 line:76%
+Conserve el número de radicación
+y la hora del servidor.
+
+paso-6-4
+00:01:27.822 --> 00:01:31.480 line:76%
+También recibirá una constancia por correo.

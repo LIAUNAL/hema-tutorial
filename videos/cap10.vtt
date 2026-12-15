@@ -1,13 +1,98 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:13.070
-Cargar el catálogo. El integrador descarga la plantilla, incorpora sus servicios y carga el archivo. Cada carga produce una versión que se puede seguir por separado.
+paso-1-1
+00:00:00.000 --> 00:00:02.268 line:76%
+Cargar el catálogo.
 
-00:00:13.320 --> 00:00:25.350
-Seguir una versión. Abra Versiones del catálogo y localice la carga de CEIBA. Revise su estado antes de solicitar validación o iniciar otra carga.
+paso-1-2
+00:00:02.268 --> 00:00:06.958 line:76%
+Descargue la plantilla y complete
+el catálogo del integrador en Excel.
 
-00:00:25.600 --> 00:00:37.550
-Distinguir el catálogo vigente. El catálogo vigente contiene la versión aprobada que puede usarse en las hojas de ruta. Una carga pendiente no la sustituye.
+paso-1-3
+00:00:06.958 --> 00:00:09.235 line:76%
+Cargue el archivo completo.
 
-00:00:37.800 --> 00:00:51.510
-Consultar desde dirección. Desde dirección se pueden consultar las versiones recibidas. Revise su estado: cargar una plantilla no equivale a aprobarla ni a publicar sus precios.
+paso-1-4
+00:00:09.235 --> 00:00:15.080 line:76%
+Si hay filas inválidas, corrija
+las que se indican antes de intentarlo de nuevo.
+
+paso-2-1
+00:00:15.320 --> 00:00:18.098 line:76%
+Comparar con la versión firmada.
+
+paso-2-2
+00:00:18.098 --> 00:00:21.222 line:76%
+Compare los servicios por identificador.
+
+paso-2-3
+00:00:21.222 --> 00:00:25.457 line:76%
+En la versión tres cambió la tarifa
+de planeación estratégica.
+
+paso-2-4
+00:00:25.457 --> 00:00:30.080 line:76%
+La versión dos sigue vigente
+mientras se revisa la nueva carga.
+
+paso-3-1
+00:00:30.320 --> 00:00:33.348 line:76%
+Revisar las etapas de aprobación.
+
+paso-3-2
+00:00:33.348 --> 00:00:37.769 line:76%
+La validación técnica requiere
+al gestor y al gerente de GMA.
+
+paso-3-3
+00:00:37.769 --> 00:00:46.120 line:76%
+Después siguen la revisión contractual, la consolidación,
+la aprobación del comité y la firma de Dirección General.
+
+paso-4-1
+00:00:46.360 --> 00:00:49.213 line:76%
+Consultar el comité del convenio.
+
+paso-4-2
+00:00:49.213 --> 00:00:53.111 line:76%
+Elija el convenio y revise
+quiénes integran su comité.
+
+paso-4-3
+00:00:53.111 --> 00:01:00.560 line:76%
+Para aprobar una versión, la persona necesita el rol
+de comité y la asignación al convenio correspondiente.
+
+paso-5-1
+00:01:00.800 --> 00:01:03.193 line:76%
+Consultar el histórico.
+
+paso-5-2
+00:01:03.193 --> 00:01:08.353 line:76%
+Al firmar una nueva versión, la anterior
+pasa al histórico de solo lectura.
+
+paso-5-3
+00:01:08.353 --> 00:01:13.000 line:76%
+Las hojas ya firmadas conservan
+su versión y sus precios.
+
+paso-6-1
+00:01:13.240 --> 00:01:15.653 line:76%
+Buscar en el directorio.
+
+paso-6-2
+00:01:15.653 --> 00:01:19.116 line:76%
+Escriba el nombre
+del servicio y pulse Buscar.
+
+paso-6-3
+00:01:19.116 --> 00:01:23.000 line:76%
+El directorio consulta
+el catálogo vigente de Campus.
+
+paso-6-4
+00:01:23.000 --> 00:01:28.760 line:76%
+Como beneficiario, puede identificar
+al integrador sin ver sus tarifas.

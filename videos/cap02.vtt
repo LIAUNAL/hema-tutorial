@@ -1,13 +1,60 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:11.070
-Localizar una cuenta. Abra Usuarios. Busque la cuenta que necesita antes de editarla y compruebe su entidad para no modificar la de otra persona.
+paso-1-1
+00:00:00.000 --> 00:00:02.338 line:76%
+Localizar una cuenta.
 
-00:00:11.320 --> 00:00:21.120
-Crear un usuario. Para una cuenta nueva, diligencie los datos solicitados. Revise el rol y la entidad antes de guardar.
+paso-1-2
+00:00:02.338 --> 00:00:04.175 line:76%
+Abra Usuarios.
 
-00:00:21.370 --> 00:00:33.480
-Revisar el menú de un rol. En Roles y menús consulte qué categorías corresponden a cada perfil. Ver un módulo en esta consulta no concede acceso a él.
+paso-1-3
+00:00:04.175 --> 00:00:10.800 line:76%
+Busque la cuenta que necesita antes de editarla y compruebe
+su entidad para no modificar la de otra persona.
 
-00:00:33.730 --> 00:00:47.280
-Reconocer el límite del rol. Administrar usuarios no permite asignar entidades a gestores. Esa tarea corresponde al Administrador Campus y sólo aparece con el permiso correspondiente.
+paso-2-1
+00:00:11.040 --> 00:00:13.032 line:76%
+Crear un usuario.
+
+paso-2-2
+00:00:13.032 --> 00:00:17.975 line:76%
+Indique el correo, el nombre
+de usuario, la entidad y el rol.
+
+paso-2-3
+00:00:17.975 --> 00:00:22.782 line:76%
+Al guardar, la persona recibe
+un enlace para crear su contraseña.
+
+paso-2-4
+00:00:22.782 --> 00:00:26.040 line:76%
+Tiene veinticuatro horas para usarlo.
+
+paso-3-1
+00:00:26.280 --> 00:00:29.129 line:76%
+Revisar el menú de un rol.
+
+paso-3-2
+00:00:29.129 --> 00:00:33.892 line:76%
+En Roles y menús consulte qué
+categorías corresponden a cada perfil.
+
+paso-3-3
+00:00:33.892 --> 00:00:38.120 line:76%
+Ver un módulo en esta consulta
+no concede acceso a él.
+
+paso-4-1
+00:00:38.360 --> 00:00:41.092 line:76%
+Asignar entidades al gestor.
+
+paso-4-2
+00:00:41.092 --> 00:00:46.703 line:76%
+Como administrador de Campus, elija
+un gestor para consultar sus entidades.
+
+paso-4-3
+00:00:46.703 --> 00:00:51.440 line:76%
+Compruebe la lista antes de agregar
+o retirar una asignación.
